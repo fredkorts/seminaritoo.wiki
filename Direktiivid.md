@@ -30,4 +30,25 @@ Antud koodis on kasutusel kolm kõige praktilisemat direktiivi:
 * v-if: Lubab meil luua tingimuslauseid HTML elementide vahel. Vastavalt tingimusele, VueJS näitab või peidab elementi, mille vahele ta on sisestatud. See direktiiv otsib automaatselt v-else või v-else-if tingimusi, kuid võib kasutada ka ilma nendeta nagu tavalises JavaScript koodis;
 * v-for: Täidab sama funktsiooni, mida iga teinegi for-tsükkel. Selle koodi puhul ta laeb meie nimede massiivi <ul> elemendi sees.
 
+Lisaks koodis välja toodud direktiivile on veel neli varianti:
 
+* v-show: Võtab sisendiks tingimuslause nagu v-if. Nende peamine vahe seisneb selles, et v-if kustutab või näitab elementi objektimudelist, ning v-show ainult muudab elemendi display reeglit block’ilt none’ile.
+* v-bind: Seob väärtused HTML elemendi atribuutide külge. Seni oleme kasutanud loogelisi sulge, et siduda defineeritud väärtused HTML elementide vahel. Selle piirang on, et me ei saa sama meetodit kasutada näiteks sellisel kujul:
+
+```<div class=”{{ nimi }}”>Minu element</div>```
+
+**Koodinäide 9. Kuidas mitte siduda andmeid atribuudi külge**
+
+Vaid tuleb kasutada v-bindi, sellisel kujul:
+
+```<div v-bind:class=”nimi”>Minu element</div>```
+
+**Koodinäide 10. Kuidas õieti siduda andmeid atribuudi külge**
+
+* v-text: täidab sama funktsiooni mis loogelised sulud andmete kuvamisel.
+```<div v-text=”nimi”></div>
+<div>{{ nimi }}</div>```
+
+**Koodinäide 11. Kahte moodi kuidas siduda andmeid ühe-poolselt HTML koodiga.**
+
+* v-model: Loob kahesuunalise andmete sidumise HTML koodis. Tavaliselt kasutatakse <input>, <textarea>, <select> elementidega.
