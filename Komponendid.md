@@ -1,4 +1,4 @@
-Komponendid on VueJS üks kõige võimsamatest funktsionaalsustest. Nad pakuvad võimaluse organiseerida meie kood eraldi plokkideks. (Vuejs, kuupäev puudub)
+Komponendid on VueJS üks kõige võimsamatest funktsionaalsustest. Nad pakuvad võimaluse organiseerida meie kood eraldi plokkideks (Vuejs, kuupäev puudub).
 
 Suuremate rakenduste puhul on soovitatav eraldada meie kood väiksemateks tükkideks, kuid keegi ei keela hoida kogu meie rakenduse loogikat ühes failis.
 
@@ -74,7 +74,7 @@ Vue.component('empty-list',{
 
 Iga kord kui me kuvame oma komponenti on meil tegemist eraldi eksemplariga, ning just selle tõttu on meil vaja et neil oleks eraldi scope. Vastasel juhul kui ühes komponendis toimuks muudatus siis see peegelduks kõikide teiste näol.
 
-Järgmisena vaatame kuidas toimub komponentide vaheline suhtlus. Peamine viis kuidas saab vanemalt lapsele (VueJS eksemplarilt komponendile või komponendilt alamkomponendile) andmeid edastada on läbi „props“ atribuudi.
+Järgmisena vaatame kuidas toimub komponentide vaheline suhtlus. Peamine viis kuidas saab vanemalt lapsele (VueJS eksemplarilt komponendile või komponendilt alamkomponendile) andmeid edastada on läbi **_props_** atribuudi.
 
 ```
 <div id="exercise">
@@ -93,7 +93,7 @@ Järgmisena vaatame kuidas toimub komponentide vaheline suhtlus. Peamine viis ku
 
 **Koodinäide 18. Andmete edastamine vanemalt lapesele props atribuudiga.**
 
-Ülaltoodud näites registreerisime oma propi nimetuse ning sisestasime sõnumi mida me tahtsime näha, aga see veel ei ole vanema ja lapse vaheline andmete edastus. Selle jaoks tuleb kasutada   v-bind direktiivi.
+Ülaltoodud näites registreerisime oma propi nimetuse ning sisestasime sõnumi mida me tahtsime näha, aga see veel ei ole vanema ja lapse vaheline andmete edastus. Selle jaoks tuleb kasutada   **_v-bind_** direktiivi.
 
 ```
 <div id="exercise">
@@ -133,7 +133,7 @@ props: {
 
 Seni me oleme näinud ainult ühes suunas andmete voogu, vanemalt lapsele. Kindlasti tekivad juhused kus läheb vaja saata andmeid lapselt vanemale. Selle jaoks peame vaatama eri sündmusi. Siin tuleb kasuks v-on direktiiv millest sai varem räägitud.
 
-Iga VueJS eksemplaril on oma kuulajate liides. See tähendab, et ta kuulab evente, ning suudab neid vallandada. Selleks et andmed jõuaks kuhugi välja tuleb meil defineerida event nimi mille kaudu toimub andmete vahetus, ning lapse komponendis tuleb otsustada milliseid andmeid saadame. All olevas koodis saadame lapse muutuja _v22rtus_. 
+Iga VueJS eksemplaril on oma kuulajate liides. See tähendab, et ta kuulab evente, ning suudab neid vallandada. Selleks et andmed jõuaks kuhugi välja tuleb meil defineerida event nimi mille kaudu toimub andmete vahetus, ning lapse komponendis tuleb otsustada milliseid andmeid saadame. All olevas koodis saadame lapse muutuja **_childValue_**. 
 
 ```
 <div id="exercise">
