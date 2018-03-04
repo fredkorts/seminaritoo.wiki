@@ -181,10 +181,10 @@ Me ei pea midagi selle sees defineerima, ning piisab vaid sisse ehitatud funktsi
 
 ```
 //esimene komponent vallandab eventi
-eventBus.$emit(‘yhineEvent’, 10)
+eventBus.$emit(‘listenToThisEvent’, eventVariable)
 
 //teine component kuulab
-eventBus.$on(‘yhineEvent’, teeMidagi(muutuja))
+eventBus.$on(‘listenToThisEvent’, doSomething(eventVariable))
 ```
 
 **Koodinäide 23. Andmete edastus kahe erineva komponendi vahel**
