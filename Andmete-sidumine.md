@@ -27,28 +27,28 @@ Ainuke piirang sellisele koodile on, et ta ei tohi sisaldada väiteid ega tingim
 ```
 **Koodinäide 6. JavaScripti näide mida ei tohi kasutada VueJS sulgude vahel.**
 
-Kahesuunaline andmete sidumine toimub, kui andmed liiguvad DOM’ist VueJS suunas. Ideaalne näide oleks, kui me lisaks andmete sidumise _<input>_ elemendile.
+Kahesuunaline andmete sidumine toimub, kui andmed liiguvad DOM’ist VueJS suunas. Ideaalne näide oleks, kui me lisaks andmete sidumise ```<input>``` elemendile.
 
 ```
 <html>
 <head><script src="https://unpkg.com/vue/dist/vue.js"></script></head>
 	<body>
-		<div id="harjutus">
-			<p>Autori nimi on: {{ nimi }} </p>
-			<input type="text" v-model="nimi">
+		<div id="exercise">
+			<p>Autori nimi on: {{ name }} </p>
+			<input type="text" v-model="name">
 		</div>
 	</body>
 	<script>
 		new Vue ({
-			el: '#harjutus',
-			data: { nimi: "Fred",vanus: 26},
+			el: '#exercise',
+			data: { name: "Fred"},
 		})
 	</script>
 </html>
 ```
 **Koodinäide 7. Kahesuunaline andmete adnmete sidumine input elemendi näitel**
 
-Ülemises koodinäites (Koodinäide 7.) me kasutasime VueJS’ile omapärast html atribuuti v-model, et luua kahesuunaline andmete sidumine. Seda nimetatakse direktiiviks, ning see on meie järgmise peatüki teemaks.
+Ülemises koodinäites (Koodinäide 7.) me kasutasime VueJS’ile omapärast html atribuuti **_v-model_**, et luua kahesuunaline andmete sidumine. Seda nimetatakse direktiiviks, ning see on meie järgmise peatüki teemaks.
 
 
 
