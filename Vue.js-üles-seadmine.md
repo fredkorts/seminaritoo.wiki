@@ -37,11 +37,13 @@ Siin kohal tuleb mainida, et selle meetodi eelduseks on Node.JS olemasolu arvuti
 **Joonis 1. vue-cli installeerimine**
 
 
+
 Ülaltoodud joonisel anname npm käsu (Node.JS paketti haldus süsteem) installeerida vue-cli globaalselt. Me võime ka teha nii, et installeerime selle ainult meie projekti kausta, aga see on juba haldus teema ja lihtsuse mõttes laseme vue-cli tervele süsteemile peale.
 
 ![kasurida2](https://i.imgur.com/ehHCiPn.png)
 
 **Joonis 2. vue projekti konfigureerimine**
+
 
 
 Nüüd kui meil on vue-cli peale pandud saame anda talle käsu, et panna meie projekt üles. Vaatame seda käsku lähemalt ja lahkame selle individuaal osadeks
