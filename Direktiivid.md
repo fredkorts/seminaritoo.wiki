@@ -46,8 +46,11 @@ Vaid tuleb kasutada v-bindi, sellisel kujul:
 **Koodinäide 10. Kuidas õieti siduda andmeid atribuudi külge**
 
 * v-text: täidab sama funktsiooni mis loogelised sulud andmete kuvamisel.
-```<div v-text=”nimi”></div>
-<div>{{ nimi }}</div>```
+
+```<div v-text=”nimi”></div>```
+
+```<div>{{ nimi }}</div>```
+
 
 **Koodinäide 11. Kahte moodi kuidas siduda andmeid ühe-poolselt HTML koodiga.**
 
