@@ -32,7 +32,7 @@ Vue.js pakub arendajatele ka käsurea vahendit, et kiirelt ja mugavalt panna vai
 
 Siin kohal tuleb mainida, et selle meetodi eelduseks on Node.JS olemasolu arvutil kuhu te plaanite installeerida vue-cli. Lihtsuse mõttes Autor ei kasuta seda meetodid ülejäänud seminaritöö raames, vaid tutvustab lugejale seda meetodid puhtalt akadeemilistel põhjustel.
 
-![kasurida1](https://imgur.com/JvjIUMF)
+![kasurida1](https://i.imgur.com/JvjIUMF.png)
 
 **Joonis 1. vue-cli installeerimine**
 
