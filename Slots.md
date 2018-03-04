@@ -1,6 +1,6 @@
 Eelmistes näidetes me saime selgeks, et me võime kuvada sama komponenti mitu korda. Nüüd tutvustame veel ühe Vue.js’ile isepärase mõiste. 
 
-Slot lubab meil edastada sisu komponentidele. Näiteks, kui meil on sama komponent mitu korda kuvatud, aga me tahame, et selle staatiline sisu oleks erinev, me lisame komponendi mallile **<slot></slot>**, ning anname talle vanemalt sisu mida me soovime näha.
+Slot lubab meil edastada sisu komponentidele. Näiteks, kui meil on sama komponent mitu korda kuvatud, aga me tahame, et selle staatiline sisu oleks erinev, me lisame komponendi mallile ```<slot></slot>```, ning anname talle vanemalt sisu mida me soovime näha.
 
 
 ```
