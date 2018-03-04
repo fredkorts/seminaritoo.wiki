@@ -27,7 +27,7 @@ Ainuke piirang sellisele koodile on, et ta ei tohi sisaldada väiteid ega tingim
 ```
 **Koodinäide 6. JavaScripti näide mida ei tohi kasutada VueJS sulgude vahel.**
 
-Kahepoolne andmete sidumine toimub, kui andmed liiguvad DOM’ist VueJS suunas. Ideaalne näide oleks, kui me lisaks andmete sidumise _<input>_ elemendile.
+Kahesuunaline andmete sidumine toimub, kui andmed liiguvad DOM’ist VueJS suunas. Ideaalne näide oleks, kui me lisaks andmete sidumise _<input>_ elemendile.
 
 ```
 <html>
@@ -46,9 +46,9 @@ Kahepoolne andmete sidumine toimub, kui andmed liiguvad DOM’ist VueJS suunas. 
 	</script>
 </html>
 ```
-**Koodinäide 7. Kahepoolne andmete adnmete sidumine input elemendi näitel**
+**Koodinäide 7. Kahesuunaline andmete adnmete sidumine input elemendi näitel**
 
-Ülemises koodinäites (Koodinäide 7.) me kasutasime VueJS’ile omapärast html atribuuti v-model, et luua kahepoolne andmete sidumine. Seda nimetatakse direktiiviks, ning see on meie järgmise peatüki teemaks.
+Ülemises koodinäites (Koodinäide 7.) me kasutasime VueJS’ile omapärast html atribuuti v-model, et luua kahesuunaline andmete sidumine. Seda nimetatakse direktiiviks, ning see on meie järgmise peatüki teemaks.
 
 
 
