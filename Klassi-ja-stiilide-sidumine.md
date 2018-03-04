@@ -3,6 +3,7 @@ Tihti tuleb meil rakendust arendades dünaamiliselt muuta meie elementide klasse
 Kuna klass ja stiil on HTML elementide atribuudid siis me võime neid manipuleerida eelnevalt mainitud  v-bind direktiiviga.
 
 Meil on mitu moodust kuidas me saame siduda klasse. 
+
 ```
 <div id="harjutus">
 	<!--Esimene meetod-->
@@ -24,7 +25,8 @@ tiitel</h1></div>
 			booleanMuutuja : false,
 		}
     });
-</script>```
+</script>
+```
 
 **Koodinäide 12. Klassi sidumine väärtusega**
 
@@ -62,3 +64,6 @@ Teine meetod annab klass atribuudile objekti mille valideerumis põhjal me kas l
 </style>
 ```
 
+**Koodinäide 13. Stiili sidumine väärtusega.**
+
+Stiilide ja klasside sidumine käib sama moodi, ning ülal olevas näites anname praktilise rakenduse sellel teemal. Siin näites liitsime elemendi laiuse reegli väärtusega mille me defineerisime VueJS eksemplaris, ning lõime meetodi mis suurendab seda. Tulemuseks on dünaamiline stiili muutus
